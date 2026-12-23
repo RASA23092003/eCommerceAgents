@@ -30,8 +30,8 @@ public class OrderAgent {
         this.chatClient = chatClient.defaultSystem(INSTRUCTION).build();
     }
 
-    public String handleCustomerQuery(String customerQuery) {
-        log.info("Processing customer query: {}", customerQuery);
+    public String handleOrderQuery(String customerQuery) {
+        log.info("[OrderAgent] Processing customer query: {}", customerQuery);
         return chatClient.prompt()
                 .user(customerQuery)
                 .tools(orderTool)

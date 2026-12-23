@@ -3,8 +3,11 @@ package com.basics.springai.Repository;
 import java.util.Map;
 import java.util.Optional;
 
+import org.springframework.stereotype.Component;
+
 import com.basics.springai.Entity.Customer;
 
+@Component
 public class CustomerRepository {
      private final Map<String, Customer> customerMap = Map.ofEntries(
     Map.entry("C101", new Customer("C101", "John", "john@gmail.com", true)),

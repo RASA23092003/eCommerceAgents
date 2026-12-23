@@ -2,8 +2,11 @@ package com.basics.springai.Repository;
 
 import java.util.Map;
 
+import org.springframework.stereotype.Component;
+
 import com.basics.springai.Entity.Product;
 
+@Component
 public class ProductRepository {
      private final Map<String, Product> productMap = Map.ofEntries(
     Map.entry("Laptop", new Product("Laptop", 55000.00, true, 2,

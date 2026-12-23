@@ -2,8 +2,11 @@ package com.basics.springai.Repository;
 
 import java.util.Map;
 
+import org.springframework.stereotype.Component;
+
 import com.basics.springai.Entity.Order;
 
+@Component
 public class OrderRepository {
     private final Map<String, Order> orderMap = Map.ofEntries(
         Map.entry("101", new Order("101", "John", "Laptop", 1, 55000, "PLACED")),
