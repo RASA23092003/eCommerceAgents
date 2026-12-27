@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{spring-ai}}/api/superviser/ask?question=where is my order 101?and can i return order 102, how much is the laptop?"
+method: GET
+queryParams:
+  question: where is my order 101?and can i return order 102, how much is the laptop?
+order: 2000

@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{spring-ai}}/api/chat?prompt=explain about springboot in one line"
+method: GET
+queryParams:
+  prompt: explain about springboot in one line
+order: 1000

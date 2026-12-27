@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{spring-ai}}/api/router/ask?query=where is my order 102 ? and can i return it?"
+method: GET
+queryParams:
+  query: where is my order 102 ? and can i return it?
+order: 4000

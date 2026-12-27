@@ -43,7 +43,7 @@ public class BaseController {
 
     @GetMapping("/api/query")
     public String orderAgent(@RequestParam String param) {
-        return orderAgent.handleCustomerQuery(param);
+        return orderAgent.handleOrderQuery(param);
     }
     
     
