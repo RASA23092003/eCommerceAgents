@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{spring-ai}}/api/query?param=book a movie ticket for id 101"
+method: GET
+queryParams:
+  param: book a movie ticket for id 101
+order: 3000

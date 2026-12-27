@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{spring-ai}}/api/pipeline/return?message=my Smart TV from 115 i dont like the color.I want to return it"
+method: GET
+queryParams:
+  message: my Smart TV from 115 i dont like the color.I want to return it
+order: 2000

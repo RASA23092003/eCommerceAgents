@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{spring-ai}}/api/chat?prompt=where is my order 1011"
+method: GET
+queryParams:
+  prompt: where is my order 1011
+order: 2000

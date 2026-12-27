@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{spring-ai}}/api/query?param=where is my order 9999"
+method: GET
+queryParams:
+  param: where is my order 9999
+order: 2000

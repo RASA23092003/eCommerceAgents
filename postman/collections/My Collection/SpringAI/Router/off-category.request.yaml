@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{spring-ai}}/api/router/ask?query=what is the whether ?"
+method: GET
+queryParams:
+  query: what is the whether ?
+order: 3000

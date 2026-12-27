@@ -1,0 +1,11 @@
+workspace:
+  id: 33dfb5e5-71e9-4215-881e-fd8823b0f78a
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+cloudResources:
+  collections:
+    ../postman/collections/My Collection: 60812873-e0fef479-d921-4d60-b42a-2c08b0018c75
+  environments:
+    ../postman/environments/SpringAi.environment.yaml: 60812873-4df43387-2151-4264-b786-fb13e7fda729
+  globals:
+    ../postman/globals/workspace.globals.yaml: dde39400-e010-43a6-8a2a-d1ecf51f9a1e
