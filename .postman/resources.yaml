@@ -6,6 +6,7 @@ workspace:
 cloudResources:
   collections:
     ../postman/collections/AI: 60812873-e0fef479-d921-4d60-b42a-2c08b0018c75
+    ../postman/collections/Digital_Bank: 60812873-b1ec6532-166d-4416-b799-e91452aaddfc
   environments:
     ../postman/environments/SpringAi.environment.yaml: 60812873-4df43387-2151-4264-b786-fb13e7fda729
   globals:
